@@ -64,3 +64,5 @@ Then, Select a workspace (See using the File Selection Dialog, if you get stucke
 And, the IDE will get started.
 
 
+There is more to come in this wiki.
+
