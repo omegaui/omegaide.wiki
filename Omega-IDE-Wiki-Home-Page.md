@@ -59,7 +59,7 @@ Then, you need to accept the LICENSE,
 
 Then, switch the animations according to your system's specs.
 
-Then, Select a workspace (See using the File Selection Dialog, if you get stucked!).
+Then, Select a workspace (See [this](https://github.com/omegaui/omegaide/issues/11), if you get stucked!).
 
 And, the IDE will get started.
 
